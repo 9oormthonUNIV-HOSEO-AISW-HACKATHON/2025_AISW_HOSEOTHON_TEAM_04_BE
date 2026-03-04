@@ -40,7 +40,7 @@ logging:
 ai:
   api:
     url: ${AI_API_URL:https://factchat-cloud.mindlogic.ai/v1/api/openai/chat/completions}
-    key: ${AI_API_KEY:2mRXEegML87s2yTf07FBaarrhwVfWJLS}
+    key: ${AI_API_KEY}
 
 app:
   cors:
@@ -84,7 +84,7 @@ spring:
       on-profile: prod
 
   datasource:
-    url: jdbc:mariadb://${DB_HOST:192.168.0.51}:${DB_PORT:3306}/${DB_NAME:family_db}
+    url: jdbc:mariadb://${DB_HOST}:${DB_PORT:3306}/${DB_NAME:family_db}
     driver-class-name: org.mariadb.jdbc.Driver
     username: ${DB_USER:family_db}
     password: ${DB_PASS}
